@@ -16,12 +16,12 @@
 每个充分大的偶数 $X$ 都有表示
 
 $$
-X=p+r,qquad p=ell^2+m^2,
+X=p+r,\qquad p=\ell^2+m^2,
 $$
 
-其中 $p,ell$ 是素数，$m$ 是自然数。正整数 $r$ 无平方因子，至多有六个素因子，每个素因子 $q$ 都满足 $q^{56}ge X$。允许 $r=1$。
+其中 $p,\ell$ 是素数，$m$ 是自然数。正整数 $r$ 无平方因子，至多有六个素因子，每个素因子 $q$ 都满足 $q^{56}\ge X$。允许 $r=1$。
 
-**Theorem.** Every sufficiently large even $X$ is the sum of a prime $p=ell^2+m^2$ with $ell$ prime and $m$ a natural number, and a positive squarefree integer with at most six prime factors, each at least $X^{1/56}$. The value one is allowed.
+**Theorem.** Every sufficiently large even $X$ is the sum of a prime $p=\ell^2+m^2$ with $ell$ prime and $m$ a natural number, and a positive squarefree integer with at most six prime factors, each at least $X^{1/56}$. The value one is allowed.
 
 ## 筛法与范围
 
