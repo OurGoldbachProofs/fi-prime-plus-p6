@@ -1,8 +1,11 @@
 # 特殊素数与六殆素数之和 · Fouvry–Iwaniec prime plus a rough P₆
 
+**项目首次验收**　[上游任务 #10896](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10896)于北京时间 2026-12-14 09:41:05 首次合入。全球首证未确认。
+
+**数学影响力自评 · 弱四大刊级潜力**　对每个充分大的偶数，同时限制素数的代数形状、另一项的素因子个数和最小素因子。另一项仍可能是合数或 1，因此没有推出强哥德巴赫猜想。 此分档仅供选题参考，不代表获奖、录用或同行评议结论。
+
 **上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/2637106943ffb5c36ed5cc8916e14cd7566d6487/lean/Conjectures/Goldbach/Anon12RoughEven.lean) · [本仓 Lean 入口](Conjectures/Goldbach/Anon12RoughEven.lean)
 
-**上游首杀时间　2026-12-14 09:41:05（北京时间，UTC+8）**
 
 [@wcwishson](https://github.com/wcwishson) 的证明首次通过上游任务 `L-goldbach-anon12-rough-even` 的核验并合入 `main`。首杀时间按 GitHub 记录的首次合入时刻计算。全球首证优先权尚未确认。
 
