@@ -1,6 +1,15 @@
 # 特殊素数与六殆素数之和 · Fouvry–Iwaniec prime plus a rough P₆
 
-**2026 年 12 月 14 日 09:41:05（北京时间）**，[@wcwishson](https://github.com/wcwishson) 提交的 [Lean 证明](Conjectures/Goldbach/Anon12RoughEven.lean) 经主仓核验后[合入 PR #10896](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10896)。这是本题在主仓首次通过并合入的记录。下列文献对照截至当日，尚未确认全球首证优先权。
+**上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/2637106943ffb5c36ed5cc8916e14cd7566d6487/lean/Conjectures/Goldbach/Anon12RoughEven.lean) · [本仓 Lean 入口](Conjectures/Goldbach/Anon12RoughEven.lean)
+
+**上游首杀时间　2026-12-14 09:41:05（北京时间，UTC+8）**
+
+[@wcwishson](https://github.com/wcwishson) 的证明首次通过上游任务 `L-goldbach-anon12-rough-even` 的核验并合入 `main`。首杀时间按 GitHub 记录的首次合入时刻计算。全球首证优先权尚未确认。
+
+| 上游事件 | 北京时间（UTC+8） | 证据 |
+|---|---|---|
+| 生成验收提交（Git 作者时间） | 2026-12-14 09:40:56 | [`2637106943`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/2637106943ffb5c36ed5cc8916e14cd7566d6487) |
+| 首次合入主分支 | **2026-12-14 09:41:05** | [PR #10896](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10896) |
 
 [![Lean proof and axioms](https://github.com/OurGoldbachProofs/fi-prime-plus-p6/actions/workflows/lean.yml/badge.svg)](https://github.com/OurGoldbachProofs/fi-prime-plus-p6/actions/runs/49195322507) · [主仓验收](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/2637106943ffb5c36ed5cc8916e14cd7566d6487) · [公理检查](Audit.lean)
 
